@@ -10,7 +10,7 @@ const site = process.env.SITE?.trim() || 'https://larecova.org';
 export default defineConfig({
   site,
   output: 'server',
-  adapter: cloudflare({ configPath: './wrangler.jsonc' }),
+  adapter: cloudflare({ configPath: './wrangler.jsonc', prerenderEnvironment: 'node' }),
   integrations: [sitemap({ filter: (url) => !new URL(url).pathname.startsWith('/404') })],
   vite: {
     plugins: [tailwindcss()]

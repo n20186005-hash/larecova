@@ -1,0 +1,37 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import GuidePageBody from '../components/GuidePageBody.astro';
+import { ALL_PAGES, GROUPS, type ContentPage } from '../data/pages';
+import { buildPageJsonLd } from '../data/pages/seo';
+import { DOMAIN_URL } from '../data/site';
+
+export const prerender = true;
+
+export function getStaticPaths() {
+  return ALL_PAGES.map((page) => ({ params: { slug: page.slug }, props: { page } }));
+}
+
+const { page } = Astro.props as { page: ContentPage };
+const group = GROUPS.find((item) => item.id === page.group)!;
+const pathEs = `/${page.slug}/`;
+const pathEn = `/en/${page.enSlug}/`;
+const crumbs = [
+  { name: 'Inicio', href: '/' },
+  { name: group.es, href: `/${group.hub}/` },
+  { name: page.es.h1, href: pathEs }
+];
+const jsonLd = buildPageJsonLd(page, 'es', new URL(pathEs, DOMAIN_URL).href, crumbs);
+---
+
+<SiteLayout
+  lang="es"
+  title={page.es.title}
+  description={page.es.description}
+  canonicalPath={pathEs}
+  altEs={pathEs}
+  altEn={pathEn}
+  crumbs={crumbs}
+  jsonLd={jsonLd}
+>
+  <GuidePageBody page={page} locale="es" />
+</SiteLayout>

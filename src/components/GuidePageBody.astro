@@ -1,0 +1,165 @@
+---
+import { ATTRACTION, PHOTOS } from '../data/site';
+import {
+  GROUPS,
+  PAGES_BY_SLUG,
+  localeContent,
+  localePath,
+  pagesInGroup,
+  type ContentPage
+} from '../data/pages';
+
+interface Props {
+  page: ContentPage;
+  locale: 'es' | 'en';
+}
+
+const { page, locale } = Astro.props;
+const content = localeContent(page, locale);
+const group = GROUPS.find((item) => item.id === page.group)!;
+
+const related = page.related
+  .map((slug) => PAGES_BY_SLUG[slug])
+  .filter((value): value is ContentPage => Boolean(value));
+
+const siblings = pagesInGroup(page.group).filter((item) => item.slug !== page.slug);
+
+const photoIndex: Record<string, number> = { A: 0, B: 1, C: 1, D: 2, E: 0, F: 2 };
+const photo = PHOTOS[photoIndex[page.group] ?? 0];
+
+const t =
+  locale === 'es'
+    ? {
+        kicker: `${group.es} · La Serena, Chile`,
+        mapTitle: 'Ubicación y cómo llegar',
+        mapBody: `La ficha pública indica ${ATTRACTION.streetAddress}, ${ATTRACTION.addressLocality}. Usa el mapa para comprobar el trayecto real hasta tu acceso antes de salir.`,
+        mapCta: 'Abrir en Google Maps',
+        faqTitle: 'Preguntas frecuentes',
+        sourcesTitle: 'Fuentes de esta página',
+        relatedTitle: 'Sigue leyendo',
+        groupTitle: `${group.es}: otras páginas`,
+        back: 'Volver a la guía principal de La Recova',
+        photoNote: 'Fotografía histórica; no representa una oferta vigente.',
+        priority: { P0: 'Prioridad alta', P1: 'Prioridad media', P2: 'Complementaria' } as Record<string, string>,
+        updated: 'Revisado el 4 de noviembre de 2026'
+      }
+    : {
+        kicker: `${group.en} · La Serena, Chile`,
+        mapTitle: 'Location and how to get there',
+        mapBody: `The public listing gives ${ATTRACTION.streetAddress}, ${ATTRACTION.addressLocality}. Use the map to check the real route to the entrance you plan to use before you leave.`,
+        mapCta: 'Open in Google Maps',
+        faqTitle: 'Frequently asked questions',
+        sourcesTitle: 'Sources for this page',
+        relatedTitle: 'Keep reading',
+        groupTitle: `More in ${group.en}`,
+        back: 'Back to the main La Recova guide',
+        photoNote: 'Historical photograph; it does not show a current offer.',
+        priority: { P0: 'High priority', P1: 'Medium priority', P2: 'Supplementary' } as Record<string, string>,
+        updated: 'Reviewed on 4 November 2026'
+      };
+
+const homeHref = locale === 'es' ? '/' : '/en/';
+---
+
+<article>
+  <header class="border-b border-recova-stone/50 bg-recova-paper py-12 lg:py-16">
+    <div class="mx-auto max-w-4xl px-5 lg:px-8">
+      <p class="section-kicker">{t.kicker}</p>
+      <h1 class="mt-3 font-display text-4xl leading-tight sm:text-5xl">{content.h1}</h1>
+      <p class="mt-5 text-lg leading-8 text-recova-ink/75">{content.intro}</p>
+      <p class="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-semibold text-recova-ink/60">
+        <span class="rounded-full border border-recova-stone px-3 py-1.5">{t.priority[page.priority]}</span>
+        <span class="rounded-full border border-recova-stone px-3 py-1.5">{t.updated}</span>
+      </p>
+    </div>
+  </header>
+
+  <div class="mx-auto grid max-w-7xl gap-12 px-5 py-14 lg:grid-cols-[1fr_20rem] lg:px-8">
+    <div class="min-w-0">
+      {content.sections.map((section) => (
+        <section class="mb-12">
+          <h2 class="font-display text-3xl leading-tight">{section.heading}</h2>
+          {section.paragraphs.map((paragraph) => <p class="mt-4 leading-8 text-recova-ink/80">{paragraph}</p>)}
+          {section.bullets?.length && (
+            <ul class="mt-5 space-y-3">
+              {section.bullets.map((bullet) => (
+                <li class="flex gap-3 leading-7 text-recova-ink/80"><span aria-hidden="true" class="mt-2 h-2 w-2 shrink-0 rounded-full bg-recova-terracotta"></span><span>{bullet}</span></li>
+              ))}
+            </ul>
+          )}
+          {section.note && <p class="mt-5 rounded-2xl border border-recova-stone bg-recova-cream px-5 py-4 text-sm leading-6 text-recova-ink/70">{section.note}</p>}
+        </section>
+      ))}
+
+      <figure class="arch-card bg-recova-stone">
+        <img src={photo.src} alt={photo.alt} loading="lazy" decoding="async" class="h-64 w-full object-cover sm:h-80" />
+        <figcaption class="absolute inset-x-3 bottom-3 rounded-2xl bg-recova-ink/75 px-4 py-2 text-xs text-white backdrop-blur">
+          {t.photoNote} {photo.credit} · <a href={photo.source} rel="noopener noreferrer" target="_blank" class="underline">Commons</a> · <a href={photo.licenseUrl} rel="noopener noreferrer" target="_blank" class="underline">{photo.license}</a>
+        </figcaption>
+      </figure>
+
+      <section class="mt-12 rounded-3xl bg-recova-ink p-7 text-white lg:p-9">
+        <h2 class="font-display text-3xl">{t.mapTitle}</h2>
+        <p class="mt-3 max-w-2xl text-white/80">{t.mapBody}</p>
+        <p class="mt-3 text-sm text-white/70">Plus Code {ATTRACTION.plusCode}</p>
+        <a href={ATTRACTION.googleMapsUrl} target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex rounded-full bg-recova-terracotta px-5 py-3 font-bold">{t.mapCta}</a>
+      </section>
+
+      {content.faq?.length && (
+        <section class="mt-12">
+          <h2 class="font-display text-3xl">{t.faqTitle}</h2>
+          <div class="mt-6 divide-y divide-recova-stone/60 border-y border-recova-stone/60">
+            {content.faq.map((item) => (
+              <details class="group py-5">
+                <summary class="flex cursor-pointer list-none items-center justify-between gap-5 font-bold">
+                  <span>{item.q}</span>
+                  <span class="text-2xl text-recova-terracotta transition group-open:rotate-45">+</span>
+                </summary>
+                <p class="max-w-3xl pt-3 leading-7 text-recova-ink/70">{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {content.sources?.length && (
+        <section class="mt-12">
+          <h2 class="font-display text-3xl">{t.sourcesTitle}</h2>
+          <ul class="source-list mt-5 space-y-3 text-sm">
+            {content.sources.map((source) => (
+              <li><a class="underline decoration-recova-stone underline-offset-4" href={source.url} rel="noopener noreferrer" target="_blank">{source.label}</a></li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </div>
+
+    <aside class="min-w-0 space-y-8">
+      {related.length > 0 && (
+        <div class="rounded-3xl border border-recova-stone bg-white p-6">
+          <h2 class="font-display text-xl">{t.relatedTitle}</h2>
+          <ul class="mt-4 space-y-3 text-sm">
+            {related.map((item) => (
+              <li><a href={localePath(item, locale)} class="font-semibold underline decoration-recova-stone underline-offset-4">{localeContent(item, locale).h1}</a></li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      <div class="rounded-3xl border border-recova-stone bg-recova-cream p-6">
+        <h2 class="font-display text-xl">{t.groupTitle}</h2>
+        <ul class="mt-4 space-y-3 text-sm">
+          {siblings.map((item) => (
+            <li><a href={localePath(item, locale)} class="underline decoration-recova-stone underline-offset-4">{localeContent(item, locale).h1}</a></li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="rounded-3xl border border-recova-stone bg-white p-6">
+        <h2 class="font-display text-xl">La Recova</h2>
+        <address class="mt-3 text-sm not-italic leading-7 text-recova-ink/70">{ATTRACTION.streetAddress}<br />{ATTRACTION.postalCode} {ATTRACTION.addressLocality}<br />{ATTRACTION.addressRegion}, Chile</address>
+        <a href={homeHref} class="mt-4 inline-flex text-sm font-bold text-recova-terracotta underline decoration-recova-stone underline-offset-4">{t.back}</a>
+      </div>
+    </aside>
+  </div>
+</article>

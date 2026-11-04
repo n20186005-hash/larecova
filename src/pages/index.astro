@@ -7,6 +7,7 @@ import {
   OPENING_HOURS_ROWS,
   SITE_NAME
 } from '../data/site';
+import { GROUPS, PAGES_BY_SLUG, pagesInGroup } from '../data/pages';
 
 const site = Astro.site;
 const canonical = site ? new URL(Astro.url.pathname, site).href : undefined;
@@ -96,6 +97,9 @@ const websiteLd = {
   <link rel="icon" href="/favicon-32.png" sizes="32x32" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
   {canonical && <link rel="canonical" href={canonical} />}
+  <link rel="alternate" hreflang="es-CL" href={site ? new URL('/', site).href : DOMAIN_URL} />
+  <link rel="alternate" hreflang="en" href={site ? new URL('/en/', site).href : `${DOMAIN_URL}/en/`} />
+  <link rel="alternate" hreflang="x-default" href={site ? new URL('/', site).href : DOMAIN_URL} />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content={SITE_NAME} />
   <meta property="og:title" content="La Recova La Serena: mercado artesanal, horarios y ubicación" />
@@ -205,6 +209,14 @@ const websiteLd = {
     <section id="mapa" class="bg-recova-cream py-20 lg:py-28"><div class="mx-auto grid max-w-7xl gap-8 px-5 lg:grid-cols-[.8fr_1.2fr] lg:px-8"><div><p class="section-kicker">Transporte detallado</p><h2 class="mt-3 font-display text-4xl sm:text-5xl">En pleno centro histórico</h2><div class="mt-6 space-y-5 text-recova-ink/75"><p><strong class="text-recova-ink">A pie:</strong> elige desde tu origen un recorrido hacia Cienfuegos/Cantournet con cruces habilitados. Revisa superficies, movilidad y restricciones antes de encadenar paradas.</p><p><strong class="text-recova-ink">Transporte público:</strong> no se ha verificado una línea, frecuencia o paradero vigente en esta guía. Comprueba el trayecto y el último tramo con el operador.</p><p><strong class="text-recova-ink">Auto:</strong> acuerda una parada legal y el regreso; la ubicación del mercado no implica disponer de estacionamiento propio.</p></div><a href="https://maps.app.goo.gl/Y37TvRasJHfBQmFW6" rel="noopener noreferrer" class="mt-7 inline-flex rounded-full bg-recova-terracotta px-5 py-3 font-bold text-white">Abrir en Google Maps</a></div><div class="overflow-hidden rounded-[2rem] border border-recova-stone bg-white shadow-xl"><iframe title="Mapa de La Recova de La Serena" src="https://www.google.com/maps?q=La%20Recova%2C%20Cienfuegos%20563%2C%20La%20Serena%2C%20Chile&output=embed&hl=es-CL" width="100%" height="520" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div></section>
 
     <section id="alrededores" class="mx-auto max-w-7xl px-5 py-20 lg:px-8 lg:py-28"><p class="section-kicker">Alrededores</p><h2 class="mt-3 font-display text-4xl sm:text-5xl">Ideas para otra parada en el centro</h2><div class="mt-10 grid gap-5 md:grid-cols-3"><article class="rounded-3xl border border-recova-stone bg-white p-7"><span class="text-sm font-bold text-recova-terracotta">Centro histórico</span><h3 class="mt-3 font-display text-2xl">Museo Arqueológico de La Serena</h3><p class="mt-3 text-recova-ink/70">El portal regional lo sitúa en Cordovéz esquina Cienfuegos. Consulta su propio horario y acceso antes de sumarlo al plan.</p></article><article class="rounded-3xl border border-recova-stone bg-white p-7"><span class="text-sm font-bold text-recova-terracotta">Paseo urbano</span><h3 class="mt-3 font-display text-2xl">Plaza de Armas</h3><p class="mt-3 text-recova-ink/70">El portal regional describe este paseo público y su pileta de piedra. Elige el trayecto según los cruces y el tiempo que tengas.</p></article><article class="rounded-3xl border border-recova-stone bg-white p-7"><span class="text-sm font-bold text-recova-terracotta">Patrimonio religioso</span><h3 class="mt-3 font-display text-2xl">Catedral de La Serena</h3><p class="mt-3 text-recova-ink/70">Una visita distinta del mercado: confirma el acceso y las actividades de la fecha antes de planear entrar.</p></article></div></section>
+
+    <section id="guias" class="bg-recova-cream py-20 lg:py-28"><div class="mx-auto max-w-7xl px-5 lg:px-8"><p class="section-kicker">Guías detalladas</p><h2 class="mt-3 font-display text-4xl sm:text-5xl">Todo sobre La Recova, por temas</h2><p class="mt-5 max-w-3xl leading-7 text-recova-ink/70">Seis bloques de guías independientes: información práctica, compras, comida, historia, qué ver cerca y rutas de visita. Cada página mantiene sus fuentes y su fecha de consulta.</p><div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        {GROUPS.map((group) => {
+          const hub = PAGES_BY_SLUG[group.hub];
+          const children = pagesInGroup(group.id).filter((page) => page.slug !== group.hub);
+          return <article class="rounded-3xl border border-recova-stone bg-white p-7"><h3 class="font-display text-2xl"><a class="underline decoration-recova-stone underline-offset-4" href={`/${hub.slug}/`}>{group.es}</a></h3><ul class="mt-4 space-y-2 text-sm leading-6"><li><a class="font-bold text-recova-terracotta underline decoration-recova-stone underline-offset-4" href={`/${hub.slug}/`}>{hub.es.h1}</a></li>{children.map((page) => <li><a class="underline decoration-recova-stone underline-offset-4" href={`/${page.slug}/`}>{page.es.h1}</a></li>)}</ul></article>;
+        })}
+      </div><p class="mt-8 text-sm text-recova-ink/65">Esta guía también está disponible en <a class="underline decoration-recova-stone underline-offset-4" href="/en/">English</a>.</p></div></section>
 
     <section class="bg-recova-terracotta py-20 text-white"><div class="mx-auto max-w-7xl px-5 lg:px-8"><p class="text-xs font-bold uppercase tracking-[.16em] text-white/70">Antes de salir</p><h2 class="mt-3 font-display text-4xl">Una fecha y un objetivo claros</h2><p class="mt-5 max-w-3xl leading-7 text-white/85">Si buscas un producto o un local concreto, confirma su atención antes del viaje. Si prefieres observar el conjunto, elige una franja compatible con el transporte de regreso; no se promete una cantidad de puestos abiertos ni una duración fija.</p></div></section>
 

@@ -1,0 +1,137 @@
+---
+import '../styles/global.css';
+import { ATTRACTION, DOMAIN_URL, SITE_NAME } from '../data/site';
+
+interface Crumb {
+  name: string;
+  href: string;
+}
+
+interface Props {
+  lang: 'es' | 'en';
+  title: string;
+  description: string;
+  /** Ruta canónica de esta misma página, con barras: /horarios/ o /en/opening-hours/ */
+  canonicalPath: string;
+  /** Ruta de la versión en español, si existe. */
+  altEs?: string;
+  /** Ruta de la versión en inglés, si existe. */
+  altEn?: string;
+  crumbs: Crumb[];
+  jsonLd?: Record<string, unknown>[];
+}
+
+const { lang, title, description, canonicalPath, altEs, altEn, crumbs, jsonLd = [] } = Astro.props;
+
+const canonical = new URL(canonicalPath, DOMAIN_URL).href;
+const altEsUrl = altEs ? new URL(altEs, DOMAIN_URL).href : undefined;
+const altEnUrl = altEn ? new URL(altEn, DOMAIN_URL).href : undefined;
+const ogImage = new URL('/images/la-recova-plaza-entrada.jpg', DOMAIN_URL).href;
+
+const nav = [
+  { es: 'Horario', en: 'Opening hours', hrefEs: '/horarios/', hrefEn: '/en/opening-hours/' },
+  { es: 'Cómo llegar', en: 'Getting there', hrefEs: '/como-llegar/', hrefEn: '/en/getting-there/' },
+  { es: 'Qué comprar', en: 'What to buy', hrefEs: '/que-comprar/', hrefEn: '/en/what-to-buy/' },
+  { es: 'Restaurantes', en: 'Restaurants', hrefEs: '/restaurantes/', hrefEn: '/en/restaurants/' },
+  { es: 'Historia', en: 'History', hrefEs: '/historia/', hrefEn: '/en/history/' },
+  { es: 'Qué ver cerca', en: 'Nearby', hrefEs: '/que-ver-cerca/', hrefEn: '/en/nearby/' },
+  { es: 'Rutas', en: 'Itineraries', hrefEs: '/itinerario-medio-dia/', hrefEn: '/en/half-day-itinerary/' }
+];
+
+const homeHref = lang === 'es' ? '/' : '/en/';
+const switchHref = lang === 'es' ? (altEn ?? '/en/') : (altEs ?? '/');
+const switchLabel = lang === 'es' ? 'English' : 'Español';
+
+const footerDisclaimer =
+  lang === 'es'
+    ? 'Guía educativa y turística independiente, no oficial y sin fines de lucro; no representa a la Municipalidad de La Serena, a la administración del mercado ni a sus locatarios. Horarios, comercios y servicios pueden cambiar.'
+    : 'Independent, non-official, non-profit educational and travel guide; it does not represent the Municipality of La Serena, the market administration or its tenants. Hours, shops and services may change.';
+
+const footerUpdated = lang === 'es' ? 'Información revisada el 4 de noviembre de 2026.' : 'Information reviewed on 4 November 2026.';
+---
+
+<!doctype html>
+<html lang={lang === 'es' ? 'es-CL' : 'en'}>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#a94a36" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-16.png" sizes="16x16" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+  <link rel="canonical" href={canonical} />
+  {altEsUrl && <link rel="alternate" hreflang="es-CL" href={altEsUrl} />}
+  {altEnUrl && <link rel="alternate" hreflang="en" href={altEnUrl} />}
+  <link rel="alternate" hreflang="x-default" href={altEsUrl ?? canonical} />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content={SITE_NAME} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:alt" content={lang === 'es' ? 'La Recova de La Serena, Chile' : 'La Recova market in La Serena, Chile'} />
+  <meta property="og:locale" content={lang === 'es' ? 'es_CL' : 'en_US'} />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="twitter:card" content="summary_large_image" />
+  {jsonLd.map((ld) => <script type="application/ld+json" is:inline set:html={JSON.stringify(ld)}></script>)}
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HXM22WWPKP');
+  </script>
+</head>
+<body>
+  <header class="fixed inset-x-0 top-0 z-40 border-b border-white/10 bg-recova-ink/90 text-white backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3 lg:px-8">
+      <a href={homeHref} class="flex items-center gap-3" aria-label={lang === 'es' ? 'Inicio La Recova' : 'La Recova home'}>
+        <img src="/favicon.svg" alt="" class="h-10 w-10 rounded-xl" />
+        <span class="font-display text-xl">La Recova</span>
+      </a>
+      <nav class="hidden gap-5 text-sm font-semibold xl:flex" aria-label={lang === 'es' ? 'Secciones' : 'Sections'}>
+        {nav.map((item) => <a href={lang === 'es' ? item.hrefEs : item.hrefEn} class="hover:text-recova-stone">{lang === 'es' ? item.es : item.en}</a>)}
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href={switchHref} class="rounded-full border border-white/25 bg-white/10 px-3 py-2 text-xs font-bold backdrop-blur" hreflang={lang === 'es' ? 'en' : 'es'}>{switchLabel}</a>
+        <a href={lang === 'es' ? '/como-llegar/' : '/en/getting-there/'} class="rounded-full bg-recova-terracotta px-4 py-2 text-sm font-bold shadow-lg">{lang === 'es' ? 'Cómo llegar' : 'Getting there'}</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-16">
+    <div class="mx-auto max-w-7xl px-5 pt-6 lg:px-8">
+      <nav aria-label={lang === 'es' ? 'Ruta de navegación' : 'Breadcrumb'} class="text-xs text-recova-ink/60">
+        {crumbs.map((crumb, index) => (
+          <>
+            {index > 0 && <span aria-hidden="true" class="px-1.5">/</span>}
+            {index === crumbs.length - 1 ? <span class="font-semibold text-recova-ink/80">{crumb.name}</span> : <a href={crumb.href} class="underline decoration-recova-stone underline-offset-4">{crumb.name}</a>}
+          </>
+        ))}
+      </nav>
+    </div>
+
+    <slot />
+  </main>
+
+  <footer class="bg-recova-ink px-5 py-12 text-white">
+    <div class="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[1.1fr_.9fr] lg:px-3">
+      <div class="flex flex-col gap-5">
+        <img src="/logo.svg" alt={ATTRACTION.name} class="h-auto w-52 rounded-2xl" />
+        <p class="max-w-3xl text-xs leading-5 text-white/50">{footerDisclaimer}</p>
+        <p class="text-xs text-white/45">{footerUpdated}</p>
+      </div>
+      <div class="text-sm leading-7 text-white/75">
+        <h2 class="font-display text-2xl text-white">{ATTRACTION.name}</h2>
+        <address class="mt-3 not-italic">{ATTRACTION.streetAddress}<br />{ATTRACTION.postalCode} {ATTRACTION.addressLocality}, {ATTRACTION.addressRegion}, Chile</address>
+        <p class="mt-2">{lang === 'es' ? 'Plus Code' : 'Plus code'} {ATTRACTION.plusCode}</p>
+        <p class="mt-2"><a href={ATTRACTION.googleMapsUrl} target="_blank" rel="noopener noreferrer" class="underline decoration-white/40 underline-offset-4">{lang === 'es' ? 'Ver en Google Maps' : 'View on Google Maps'}</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

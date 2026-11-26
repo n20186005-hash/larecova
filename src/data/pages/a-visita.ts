@@ -173,7 +173,7 @@ export const pagesVisita: ContentPage[] = [
           heading: 'El último tramo es el que importa',
           paragraphs: [
             'Muchos problemas surgen en los últimos metros: dónde bajarse, qué vereda tomar y por qué acceso entrar.',
-            'Abre el mapa, mira la calle junto al punto y decide tu acceso antes de llegar.'
+            'Busca el acceso al mercado por calle Cienfuegos, en el sector de Cantournet. Turismo La Serena describe la llegada por Cienfuegos; comprueba las condiciones del acceso antes de ir.'
           ],
           note: 'Guía independiente y no oficial; la información de rutas puede cambiar sin aviso.'
         }
@@ -230,7 +230,7 @@ export const pagesVisita: ContentPage[] = [
           heading: 'The last stretch is what matters',
           paragraphs: [
             'Most problems happen in the final metres: where to get off, which pavement to take and which entrance to use.',
-            'Open the map, look at the street next to the pin and decide your entrance before you arrive.'
+            'Look for the market entrance on Cienfuegos near Cantournet. Turismo La Serena describes arriving along Cienfuegos; check current entrance conditions before setting off.'
           ],
           note: 'Independent, non-official guide; route information can change without notice.'
         }

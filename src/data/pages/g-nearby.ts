@@ -161,5 +161,361 @@ export const pagesNearby: ContentPage[] = [
       }
     ]
   }
+},
+{
+  "slug": "catedral-la-serena",
+  "enSlug": "la-serena-cathedral",
+  "group": "E",
+  "priority": "P1",
+  "keyword": "catedral de la serena visita",
+  "keywordEn": "la serena cathedral visit",
+  "related": [
+    "plaza-de-armas",
+    "iglesia-santo-domingo",
+    "iglesia-san-agustin",
+    "que-ver-cerca"
+  ],
+  "reviewedOn": "2026-11-30",
+  "destination": {
+    "name": "Catedral de La Serena",
+    "address": "Los Carrera esquina Cordovez, La Serena",
+    "mapUrl": "https://www.google.com/maps/place/Catedral+de+La+Serena/@-29.9029816,-71.2511993,745m/data=!3m2!1e3!4b1!4m6!3m5!1s0x9691ca7a7d7b68a7:0xe48556c2d34f43b8!8m2!3d-29.9029816!4d-71.2511993!16s%2Fg%2F121_zmsv!5m1!1e2"
+  },
+  "es": {
+    "title": "Catedral de La Serena: fachada, visita y ubicación | La Recova",
+    "description": "La Catedral en Los Carrera con Cordovez: arquitectura neoclásica, orientación desde la Plaza de Armas y acceso al templo sin confundirlo con el museo religioso.",
+    "h1": "Catedral de La Serena",
+    "intro": "La Catedral ocupa la esquina de Los Carrera con Cordovez, frente al entorno de la Plaza de Armas. Es una parada para observar arquitectura neoclásica al continuar el paseo desde La Recova. La entrada al templo y la visita al Museo de Arte Religioso deben comprobarse por separado.",
+    "sections": [
+      {
+        "heading": "Qué distingue a la Catedral",
+        "paragraphs": [
+          "El portal turístico regional describe una planta basilical de tres naves, con columnas, techumbre de madera y una torre en el eje de la fachada. Su composición es distinta de la nave única de Santo Domingo.",
+          "Desde el espacio público, mira primero la relación entre la torre central y el cuerpo del edificio. Si hay acceso y no interrumpes el culto, podrás apreciar cómo las columnas dividen el interior."
+        ]
+      },
+      {
+        "heading": "Una iglesia del siglo XIX",
+        "paragraphs": [
+          "La información regional vincula la edificación actual con Juan Herbage y 1844. El templo sustituye a una iglesia anterior: no conviene atribuir toda la construcción visible a los primeros años de la ciudad.",
+          "La guía turística local describe el piso de mármol blanco y negro y los vitrales. Son detalles para observar si el interior está habilitado, no una promesa de acceso a cada sector."
+        ]
+      },
+      {
+        "heading": "Dónde buscar el acceso",
+        "paragraphs": [
+          "Usa la esquina Los Carrera–Cordovez como referencia del templo. Google Maps muestra la misma Catedral con dirección Gregorio Cordovez 327; el mapa de esta página apunta a ese edificio. Sigue la señalización de entrada y consulta al personal si hay una celebración.",
+          "El museo religioso es otra visita. Que el templo esté abierto no confirma que puedas entrar al museo ni a espacios anexos; revisa sus condiciones aparte."
+        ]
+      },
+      {
+        "heading": "Del mercado a la plaza y a Santo Domingo",
+        "paragraphs": [
+          "El plan municipal del centro histórico relaciona La Recova y la Plaza de Armas por el eje de calle Prat; Cordovez enlaza la Catedral y Santo Domingo. Puedes usar la plaza para organizar esas dos paradas, ajustando el recorrido a los cruces habilitados.",
+          "Si solo quieres ver exteriores, empieza por la Catedral y compara después su fachada con Santo Domingo. No se fija un tiempo de caminata ni de visita."
+        ]
+      },
+      {
+        "heading": "Horario y condiciones antes de entrar",
+        "paragraphs": [
+          "Al 30 de noviembre de 2026 no se ha confirmado un horario turístico, tarifa de entrada ni calendario de misas para esta guía. Revisa los avisos del templo; el mapa sirve para ubicarlo, no garantiza apertura.",
+          "Deja libres los accesos, evita fotografiar durante celebraciones y pregunta por el acceso sin escalones si lo necesitas. No se ha auditado la accesibilidad de todo el edificio."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Dónde queda la Catedral?",
+        "a": "En Los Carrera esquina Cordovez. Maps la identifica como Catedral de La Serena y publica Gregorio Cordovez 327."
+      },
+      {
+        "q": "¿La entrada incluye el Museo de Arte Religioso?",
+        "a": "Esta guía no ofrece una entrada conjunta. Confirma la apertura y las condiciones del museo por separado."
+      },
+      {
+        "q": "¿Hay un horario de visita confirmado?",
+        "a": "No hay un horario turístico confirmado en esta guía. Consulta la señalización y al personal del templo para la fecha elegida."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Turismo Región de Coquimbo · Catedral",
+        "url": "https://turismoregiondecoquimbo.cl/cultura-y-patrimonio/"
+      },
+      {
+        "label": "Turismo La Serena · Iglesia Catedral",
+        "url": "https://turismolaserena.cl/iglesia-catedral-de-la-serena"
+      },
+      {
+        "label": "Municipalidad de La Serena · Planos del centro histórico, 2023",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=1198848"
+      },
+      {
+        "label": "Google Maps · Catedral de La Serena · 30/11/2026",
+        "url": "https://www.google.com/maps/place/Catedral+de+La+Serena/@-29.9029816,-71.2511993,745m/data=!3m2!1e3!4b1!4m6!3m5!1s0x9691ca7a7d7b68a7:0xe48556c2d34f43b8!8m2!3d-29.9029816!4d-71.2511993!16s%2Fg%2F121_zmsv!5m1!1e2"
+      }
+    ]
+  },
+  "en": {
+    "title": "La Serena Cathedral: architecture, location and visiting | La Recova",
+    "description": "Find the Cathedral at Los Carrera and Cordovez, explore its neoclassical architecture and plan a Plaza de Armas walk. Check church and religious museum access separately.",
+    "h1": "La Serena Cathedral",
+    "intro": "At Los Carrera and Cordovez, the Cathedral is an architectural stop beside the Plaza de Armas on a walk from La Recova. Its neoclassical design offers a different experience from the market. Check entry to the church and the Museum of Religious Art separately.",
+    "sections": [
+      {
+        "heading": "Read the three-aisled design",
+        "paragraphs": [
+          "The regional tourism portal describes a basilical plan with three aisles, columns, a timber roof and a tower aligned with the facade. That layout contrasts with the single nave at Santo Domingo.",
+          "From the public space, look at the relationship between the central tower and the main building. If the interior is available and worship is not interrupted, the rows of columns help explain its division into aisles."
+        ]
+      },
+      {
+        "heading": "Understand the nineteenth-century building",
+        "paragraphs": [
+          "Regional information associates the present building with Juan Herbage and 1844. It replaced an earlier church, so the surviving structure should not all be dated to the city’s foundation.",
+          "The local tourism guide describes the black-and-white marble floor and stained glass. Look for those details only in areas open to visitors; their description is not a guarantee of access."
+        ]
+      },
+      {
+        "heading": "Find the church entrance",
+        "paragraphs": [
+          "Use Los Carrera and Cordovez as the church’s street-corner reference. Google Maps identifies the same Cathedral at Gregorio Cordovez 327. The map on this page points to that building; follow entrance signs and ask staff if a service is underway.",
+          "The religious art museum is a separate visit. An open church does not establish that the museum or adjoining rooms are accessible; check those arrangements independently."
+        ]
+      },
+      {
+        "heading": "Connect the market, square and churches",
+        "paragraphs": [
+          "The municipality’s historic-centre plan links La Recova and the Plaza de Armas along Prat, while Cordovez connects the Cathedral and Santo Domingo. Use the square to organise these stops and follow available crossings.",
+          "For an exterior-focused walk, start at the Cathedral and then compare Santo Domingo’s facade. No fixed walking or visiting time is promised."
+        ]
+      },
+      {
+        "heading": "Check visiting conditions",
+        "paragraphs": [
+          "As of 30 November 2026, this guide has no confirmed tourist-entry timetable, admission charge or Mass schedule. Check church notices for your date. The map identifies the location and does not guarantee opening.",
+          "Keep entrances clear, avoid photographing services and ask about step-free entry if needed. Accessibility throughout the building has not been audited."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where is the Cathedral?",
+        "a": "At Los Carrera and Cordovez. Google Maps lists Catedral de La Serena at Gregorio Cordovez 327."
+      },
+      {
+        "q": "Does church entry include the religious art museum?",
+        "a": "This guide offers no combined admission. Confirm museum access and conditions separately."
+      },
+      {
+        "q": "Are tourist visiting hours confirmed?",
+        "a": "No tourist-entry timetable is confirmed here. Check church notices and ask staff about your visit date."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Turismo Región de Coquimbo · Catedral",
+        "url": "https://turismoregiondecoquimbo.cl/cultura-y-patrimonio/"
+      },
+      {
+        "label": "Turismo La Serena · Iglesia Catedral",
+        "url": "https://turismolaserena.cl/iglesia-catedral-de-la-serena"
+      },
+      {
+        "label": "Municipalidad de La Serena · Planos del centro histórico, 2023",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=1198848"
+      },
+      {
+        "label": "Google Maps · Catedral de La Serena · 30/11/2026",
+        "url": "https://www.google.com/maps/place/Catedral+de+La+Serena/@-29.9029816,-71.2511993,745m/data=!3m2!1e3!4b1!4m6!3m5!1s0x9691ca7a7d7b68a7:0xe48556c2d34f43b8!8m2!3d-29.9029816!4d-71.2511993!16s%2Fg%2F121_zmsv!5m1!1e2"
+      }
+    ]
+  }
+},
+{
+  "slug": "iglesia-santo-domingo",
+  "enSlug": "santo-domingo-church",
+  "group": "E",
+  "priority": "P1",
+  "keyword": "iglesia santo domingo la serena",
+  "keywordEn": "santo domingo church la serena",
+  "related": [
+    "catedral-la-serena",
+    "plaza-de-armas",
+    "iglesias-historicas",
+    "que-ver-cerca"
+  ],
+  "reviewedOn": "2026-11-30",
+  "destination": {
+    "name": "Iglesia Santo Domingo, La Serena",
+    "address": "Gregorio Cordovez 235, entre Matta y Pedro Pablo Muñoz, La Serena",
+    "mapUrl": "https://www.google.com/maps/place/Santo+Domingo+Church/@-29.9034892,-71.2535192,745m/data=!3m2!1e3!4b1!4m6!3m5!1s0x9691ca70647a0a8f:0x8a7efe99b301b814!8m2!3d-29.9034892!4d-71.2535192!16s%2Fg%2F12z65f5n3!5m1!1e2"
+  },
+  "es": {
+    "title": "Iglesia Santo Domingo de La Serena: piedra y visita | La Recova",
+    "description": "Santo Domingo en Gregorio Cordovez: nave única, fachada de piedra, historia de la reapertura de 2019 y cómo ubicar el templo sin asumir horarios actuales.",
+    "h1": "Iglesia Santo Domingo de La Serena",
+    "intro": "Santo Domingo es una iglesia de una nave, de piedra caliza y madera, en el tramo de Cordovez entre Matta y Pedro Pablo Muñoz. Puede incorporarse al paseo desde la Plaza de Armas. Su interés está en la arquitectura colonial y la historia de sus reparaciones; comprueba el acceso del día antes de entrar.",
+    "sections": [
+      {
+        "heading": "Piedra, madera y una sola nave",
+        "paragraphs": [
+          "La descripción regional destaca la nave única y la combinación de piedra caliza y madera. Frente al edificio, observa la escala de su fachada antes de compararla con la Catedral de tres naves.",
+          "Turismo La Serena describe el techado interior de vigas y el pasillo hacia el altar. Si el acceso está permitido, son puntos para entender un espacio longitudinal sin recorrer dependencias de uso interno."
+        ]
+      },
+      {
+        "heading": "La reapertura de 2019 es historia, no un horario actual",
+        "paragraphs": [
+          "Comunicaciones La Serena informó el 11 de agosto de 2019 de la reapertura tras trabajos iniciados en 2018. El relato los relaciona con daños del terremoto de septiembre de 2015 y explica reparaciones de la nave y la torre.",
+          "Ese anuncio documenta una etapa de conservación; no demuestra que el templo esté abierto a una hora concreta en 2026. Tampoco se trasladan aquí horarios de misa de antiguas guías."
+        ]
+      },
+      {
+        "heading": "Ubicación del templo y mapa",
+        "paragraphs": [
+          "La referencia histórica y de visita es Gregorio Cordovez 235, entre Matta y Pedro Pablo Muñoz. El portal regional lo sitúa en Cordovez hacia Pedro Pablo Muñoz. Busca el frontis del templo en ese tramo y sigue la señalización del acceso habilitado.",
+          "La ficha de Google Maps muestra el mismo lugar como Santo Domingo Church, con dirección Manuel Antonio Matta 547. Es una referencia postal diferente: usa el mapa para ubicar el templo, sin dar por hecho que la puerta más próxima al pin sea una entrada pública."
+        ]
+      },
+      {
+        "heading": "Cómo sumarlo a la caminata",
+        "paragraphs": [
+          "Desde la Plaza de Armas, la guía turística orienta hacia el oeste por Cordovez. El plan municipal también identifica esa calle como eje que relaciona la plaza, la Catedral y Santo Domingo.",
+          "Puedes elegir una visita de exteriores a ambas iglesias, o entrar solo en la que tenga acceso disponible. Es una propuesta flexible: no se garantizan minutos de recorrido ni apertura simultánea."
+        ]
+      },
+      {
+        "heading": "Acceso y preparación",
+        "paragraphs": [
+          "No se ha confirmado una tarifa, horario turístico ni acceso actual a la gruta o a otros anexos al 30 de noviembre de 2026. Si la visita depende del interior, confirma en el templo antes de reorganizar tu día.",
+          "Respeta las celebraciones y deja despejadas las puertas. Si necesitas una rampa u otra adaptación, consulta las condiciones reales; esta guía no certifica un itinerario accesible."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Dónde buscar la iglesia?",
+        "a": "En el tramo de Gregorio Cordovez entre Matta y Pedro Pablo Muñoz; la referencia histórica es Cordovez 235. El mapa enlaza el templo Santo Domingo de La Serena."
+      },
+      {
+        "q": "¿La noticia de reapertura confirma que abre hoy?",
+        "a": "No. Es una noticia de agosto de 2019 sobre reparaciones anteriores. Comprueba el acceso y los avisos actuales."
+      },
+      {
+        "q": "¿Está garantizado visitar la gruta?",
+        "a": "No se ha confirmado su acceso actual. No se ofrece un calendario para la gruta ni otros anexos."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Turismo Región de Coquimbo · Santo Domingo",
+        "url": "https://turismoregiondecoquimbo.cl/cultura-y-patrimonio/"
+      },
+      {
+        "label": "Turismo La Serena · Iglesia Santo Domingo",
+        "url": "https://turismolaserena.cl/iglesia-santo-domingo"
+      },
+      {
+        "label": "Iglesia.cl · Reapertura del templo, noticia del 11/08/2019",
+        "url": "https://www.iglesia.cl/38850-templo-santo-domingo-reabre-sus-puertas-a-la-comunidad-de-la-serena.html"
+      },
+      {
+        "label": "Municipalidad de La Serena · Planos del centro histórico, 2023",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=1198848"
+      },
+      {
+        "label": "Google Maps · Santo Domingo Church · 30/11/2026",
+        "url": "https://www.google.com/maps/place/Santo+Domingo+Church/@-29.9034892,-71.2535192,745m/data=!3m2!1e3!4b1!4m6!3m5!1s0x9691ca70647a0a8f:0x8a7efe99b301b814!8m2!3d-29.9034892!4d-71.2535192!16s%2Fg%2F12z65f5n3!5m1!1e2"
+      },
+      {
+        "label": "Biblioteca del Congreso Nacional · Decreto 253, dirección histórica",
+        "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=186051.2001-08-18.0.0%23&nombrearchivo=DTO-253-EXENTO_02-JUN-2001&radioExportar=Normas"
+      }
+    ]
+  },
+  "en": {
+    "title": "Santo Domingo Church in La Serena: stonework and visiting | La Recova",
+    "description": "Find Santo Domingo on Gregorio Cordovez, explore its single-nave design and understand the 2019 reopening report. Check current entry and adjoining spaces separately.",
+    "h1": "Santo Domingo Church in La Serena",
+    "intro": "Santo Domingo is a single-nave limestone and timber church on Cordovez between Matta and Pedro Pablo Muñoz. Add it to a walk from the Plaza de Armas for colonial architecture and a history of repair and conservation. Check the day’s access before entering.",
+    "sections": [
+      {
+        "heading": "A single nave in stone and timber",
+        "paragraphs": [
+          "The regional description highlights one nave and the combination of limestone and wood. Look at the scale of the facade before comparing it with the three-aisled Cathedral.",
+          "Turismo La Serena describes the interior beams and the aisle leading towards the altar. If visitors are admitted, those features help explain its long internal space without entering private rooms."
+        ]
+      },
+      {
+        "heading": "Put the 2019 reopening in context",
+        "paragraphs": [
+          "A report from Comunicaciones La Serena, published on 11 August 2019, documents reopening after repairs begun in 2018. It connects the work with damage from the September 2015 earthquake and describes repairs to the nave and tower.",
+          "This is a record of conservation history, not evidence of opening at a particular time in 2026. Old guidebook service times are not presented here as a current schedule."
+        ]
+      },
+      {
+        "heading": "Locate the church, then check the entrance",
+        "paragraphs": [
+          "The historical visiting reference is Gregorio Cordovez 235, between Matta and Pedro Pablo Muñoz. The regional portal places it on Cordovez towards Pedro Pablo Muñoz. Look for the church frontage on that stretch and follow signs for the entrance in use.",
+          "Google Maps identifies the same place as Santo Domingo Church, with the address Manuel Antonio Matta 547. That is a different postal reference. Use the map to locate the church rather than assuming the nearest door to its pin is a public entrance."
+        ]
+      },
+      {
+        "heading": "Continue along Cordovez",
+        "paragraphs": [
+          "From the Plaza de Armas, the tourism guide directs visitors west along Cordovez. The municipal historic-centre plan also identifies this street as a connection between the square, Cathedral and Santo Domingo.",
+          "Choose an exterior walk past both churches or enter only where access is available. Treat this as a flexible plan: walking times and simultaneous opening are not guaranteed."
+        ]
+      },
+      {
+        "heading": "Check entry and adjoining spaces",
+        "paragraphs": [
+          "As of 30 November 2026, no current tourist-entry timetable, admission charge or access to the grotto or other adjoining spaces has been confirmed for this guide. If the interior is essential to your plan, check locally first.",
+          "Respect services and keep doorways clear. Ask about ramps or other arrangements if required; this guide does not certify an accessible route."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where should I look for the church?",
+        "a": "On Gregorio Cordovez between Matta and Pedro Pablo Muñoz; the historical reference is Cordovez 235. The map identifies Santo Domingo Church in La Serena."
+      },
+      {
+        "q": "Does the reopening report mean it is open today?",
+        "a": "No. It is an August 2019 report about earlier repairs. Check current entrance signs and access locally."
+      },
+      {
+        "q": "Is the grotto guaranteed to be accessible?",
+        "a": "Its current access has not been confirmed. This guide supplies no timetable for the grotto or adjoining spaces."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Turismo Región de Coquimbo · Santo Domingo",
+        "url": "https://turismoregiondecoquimbo.cl/cultura-y-patrimonio/"
+      },
+      {
+        "label": "Turismo La Serena · Iglesia Santo Domingo",
+        "url": "https://turismolaserena.cl/iglesia-santo-domingo"
+      },
+      {
+        "label": "Iglesia.cl · Reapertura del templo, noticia del 11/08/2019",
+        "url": "https://www.iglesia.cl/38850-templo-santo-domingo-reabre-sus-puertas-a-la-comunidad-de-la-serena.html"
+      },
+      {
+        "label": "Municipalidad de La Serena · Planos del centro histórico, 2023",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=1198848"
+      },
+      {
+        "label": "Google Maps · Santo Domingo Church · 30/11/2026",
+        "url": "https://www.google.com/maps/place/Santo+Domingo+Church/@-29.9034892,-71.2535192,745m/data=!3m2!1e3!4b1!4m6!3m5!1s0x9691ca70647a0a8f:0x8a7efe99b301b814!8m2!3d-29.9034892!4d-71.2535192!16s%2Fg%2F12z65f5n3!5m1!1e2"
+      },
+      {
+        "label": "Biblioteca del Congreso Nacional · Decreto 253, dirección histórica",
+        "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=186051.2001-08-18.0.0%23&nombrearchivo=DTO-253-EXENTO_02-JUN-2001&radioExportar=Normas"
+      }
+    ]
+  }
 }
 ];

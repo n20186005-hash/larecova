@@ -9,7 +9,7 @@ export const pagesAlrededores: ContentPage[] = [
     priority: 'P0',
     keyword: 'qué ver cerca de la recova',
     keywordEn: 'what to see near la recova',
-    related: ['iglesia-san-agustin', 'plaza-de-armas', 'museo-arqueologico', 'iglesias-historicas', 'centro-historico', 'itinerario-1-hora', 'itinerario-medio-dia'],
+    related: ['catedral-la-serena', 'iglesia-santo-domingo', 'iglesia-san-agustin', 'plaza-de-armas', 'museo-arqueologico', 'iglesias-historicas', 'centro-historico', 'itinerario-1-hora', 'itinerario-medio-dia'],
     es: {
       title: 'Qué ver cerca de La Recova: centro histórico | La Recova La Serena',
       description:
@@ -144,7 +144,7 @@ export const pagesAlrededores: ContentPage[] = [
     priority: 'P1',
     keyword: 'plaza de armas la serena',
     keywordEn: 'plaza de armas la serena',
-    related: ['que-ver-cerca', 'centro-historico', 'paseo-peatonal', 'itinerario-1-hora'],
+    related: ['catedral-la-serena', 'iglesia-santo-domingo', 'que-ver-cerca', 'centro-historico', 'paseo-peatonal', 'itinerario-1-hora'],
     es: {
       title: 'Plaza de Armas de La Serena: qué saber | La Recova La Serena',
       description:
@@ -449,7 +449,7 @@ export const pagesAlrededores: ContentPage[] = [
     priority: 'P1',
     keyword: 'iglesias históricas la serena centro',
     keywordEn: 'historic churches la serena centre',
-    related: ['iglesia-san-agustin', 'que-ver-cerca', 'centro-historico', 'plaza-de-armas', 'museo-arqueologico'],
+    related: ['catedral-la-serena', 'iglesia-santo-domingo', 'iglesia-san-agustin', 'que-ver-cerca', 'centro-historico', 'plaza-de-armas', 'museo-arqueologico'],
     es: {
       title: 'Iglesias históricas del centro de La Serena | La Recova La Serena',
       description:

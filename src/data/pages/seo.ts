@@ -26,7 +26,13 @@ export function buildPageJsonLd(
     mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
     isPartOf: { '@id': `${DOMAIN_URL}/#website` },
     publisher: { '@type': 'Organization', name: SITE_NAME, url: DOMAIN_URL },
-    about: {
+    about: page.destination ? {
+      '@type': 'Place',
+      '@id': `${canonical}#place`,
+      name: page.destination.name,
+      address: page.destination.address,
+      hasMap: page.destination.mapUrl
+    } : {
       '@type': ['TouristAttraction', 'Place'],
       '@id': `${DOMAIN_URL}/#attraction`,
       name: ATTRACTION.name,

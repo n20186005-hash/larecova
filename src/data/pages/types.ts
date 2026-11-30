@@ -45,6 +45,8 @@ export type PageLocale = {
 };
 
 export type ContentPage = {
+  reviewedOn?: string;
+  destination?: { name: string; address: string; mapUrl: string };
   /** Ruta en español: /<slug>/ */
   slug: string;
   /** Ruta en inglés: /en/<enSlug>/ */

@@ -9,7 +9,7 @@ export const pagesAlrededores: ContentPage[] = [
     priority: 'P0',
     keyword: 'qué ver cerca de la recova',
     keywordEn: 'what to see near la recova',
-    related: ['plaza-de-armas', 'museo-arqueologico', 'iglesias-historicas', 'centro-historico', 'itinerario-1-hora', 'itinerario-medio-dia'],
+    related: ['iglesia-san-agustin', 'plaza-de-armas', 'museo-arqueologico', 'iglesias-historicas', 'centro-historico', 'itinerario-1-hora', 'itinerario-medio-dia'],
     es: {
       title: 'Qué ver cerca de La Recova: centro histórico | La Recova La Serena',
       description:
@@ -287,126 +287,161 @@ export const pagesAlrededores: ContentPage[] = [
     }
   },
   {
-    slug: 'museo-arqueologico',
-    enSlug: 'archaeological-museum',
-    group: 'E',
-    priority: 'P1',
-    keyword: 'museo arqueológico la serena',
-    keywordEn: 'la serena archaeological museum',
-    related: ['que-ver-cerca', 'centro-historico', 'iglesias-historicas', 'visita-en-dia-de-lluvia'],
-    es: {
-      title: 'Museo Arqueológico de La Serena: qué saber | La Recova La Serena',
-      description:
-        'Museo Arqueológico de La Serena como parada junto a La Recova: ubicación citada en Cordovéz esquina Cienfuegos, para quién es útil y qué confirmar antes de ir.',
-      h1: 'Museo Arqueológico de La Serena',
-      intro:
-        'El Museo Arqueológico de La Serena es un punto del centro histórico que menciona el portal regional de turismo, en Cordovéz esquina Cienfuegos. Está cerca del mercado y suele considerarse una opción de interior, útil en un día de lluvia. Esta guía no publica su horario ni su entrada: conviene confirmarlos antes de ir.',
-      sections: [
-        {
-          heading: 'Qué es y dónde lo sitúan las fuentes',
-          paragraphs: [
-            'El portal regional de turismo lo menciona en el centro, en Cordovéz esquina Cienfuegos. Es un museo arqueológico, es decir, un espacio de colección y no un punto de paso.',
-            'Su cercanía al mercado lo hace encajar en una caminata por el casco antiguo.'
-          ],
-          bullets: [
-            'Citado en Cordovéz esquina Cienfuegos.',
-            'Museo arqueológico, espacio de colección.',
-            'Punto del centro histórico junto a La Recova.'
-          ],
-          note: 'Ubicación según fuentes regionales; esta guía no es una ficha oficial del museo.'
-        },
-        {
-          heading: 'Para quién resulta útil',
-          paragraphs: [
-            'Encaja con quien busca contenido histórico y cultural, y también con una visita familiar que necesita una actividad de interior.',
-            'Si tu plan depende del clima, es un candidato para un día de lluvia, siempre que confirmes su apertura ese día.'
-          ],
-          bullets: [
-            'Interés histórico y cultural.',
-            'Actividad de interior para días de lluvia.',
-            'Alternativa al paseo al aire libre.'
-          ]
-        },
-        {
-          heading: 'Qué confirmar antes de ir',
-          paragraphs: [
-            'Confirma el horario, si hay entrada y si abre ese día. El directorio de servicios turísticos de SERNATUR permite buscar información de servicios; para datos del museo, revisa también sus canales propios.',
-            'Esta guía no verifica precios ni calendario del museo.'
-          ],
-          note: 'No se publican horarios ni tarifas no verificadas.'
-        },
-        {
-          heading: 'Cómo combinarlo con La Recova',
-          paragraphs: [
-            'Una forma sencilla es empezar en el mercado y seguir con el museo, o al revés, según la hora a la que abras cada uno. Revisa el mapa para el trayecto real.'
-          ]
-        }
-      ],
-      faq: [
-        { q: '¿Dónde está el Museo Arqueológico de La Serena?', a: 'El portal regional de turismo lo sitúa en el centro, en Cordovéz esquina Cienfuegos, cerca de La Recova.' },
-        { q: '¿Cuál es su horario de apertura?', a: 'Esta guía no publica un horario porque no lo ha verificado. Confírmalo en los canales del museo antes de ir.' },
-        { q: '¿Es una buena opción para un día de lluvia?', a: 'Es una actividad de interior, así que puede servir para un día de lluvia, siempre que confirmes que abre ese día.' },
-        { q: '¿Sirve para ir con niños?', a: 'Un museo puede encajar en una visita familiar, pero revisa sus condiciones y su horario antes de plantearlo como plan con niños.' }
-      ],
-      sources: [SRC.sernaturPatrimonio, SRC.sernaturDirectorio, SRC.sernaturVida]
-    },
-    en: {
-      title: 'Museo Arqueológico de La Serena: what to know | La Recova La Serena',
-      description:
-        'The Museo Arqueológico de La Serena as a stop next to La Recova: the location given as Cordovéz esquina Cienfuegos, who it suits, and what to check before going.',
-      h1: 'Museo Arqueológico de La Serena',
-      intro:
-        'The Museo Arqueológico de La Serena is a historic-centre point mentioned by the regional tourism portal, at Cordovéz esquina Cienfuegos. It is close to the market and is often seen as an indoor option, useful on a rainy day. This guide prints neither its hours nor its entry fee: confirm them before going.',
-      sections: [
-        {
-          heading: 'What it is and where the sources place it',
-          paragraphs: [
-            'The regional tourism portal mentions it in the centre, at Cordovéz esquina Cienfuegos. It is an archaeological museum — a collection space rather than a spot you just pass through.',
-            'Its closeness to the market makes it fit a walk through the old town.'
-          ],
-          bullets: [
-            'Mentioned at Cordovéz esquina Cienfuegos.',
-            'An archaeological museum, a collection space.',
-            'A historic-centre point next to La Recova.'
-          ],
-          note: 'Location per regional sources; this guide is not an official listing for the museum.'
-        },
-        {
-          heading: 'Who it suits',
-          paragraphs: [
-            'It suits those looking for historical and cultural content, and also a family visit that needs an indoor activity.',
-            'If your plan depends on the weather, it is a candidate for a rainy day, as long as you confirm it opens that day.'
-          ],
-          bullets: [
-            'Historical and cultural interest.',
-            'An indoor activity for rainy days.',
-            'An alternative to an outdoor walk.'
-          ]
-        },
-        {
-          heading: 'What to check before you go',
-          paragraphs: [
-            'Confirm the hours, whether there is an entry fee and whether it opens that day. The SERNATUR tourist services directory lets you look up service information; for museum details, check its own channels too.',
-            'This guide verifies no prices or calendar for the museum.'
-          ],
-          note: 'No unverified hours or rates are published.'
-        },
-        {
-          heading: 'How to pair it with La Recova',
-          paragraphs: [
-            'One simple way is to start at the market and continue to the museum, or the reverse, depending on the times you each open. Check the map for the real route.'
-          ]
-        }
-      ],
-      faq: [
-        { q: 'Where is the Museo Arqueológico de La Serena?', a: 'The regional tourism portal places it in the centre, at Cordovéz esquina Cienfuegos, near La Recova.' },
-        { q: 'What are its opening hours?', a: 'This guide prints no hours because it has not verified them. Confirm them on the museum’s own channels before going.' },
-        { q: 'Is it a good option for a rainy day?', a: 'It is an indoor activity, so it can work for a rainy day, as long as you confirm it opens that day.' },
-        { q: 'Is it suitable with children?', a: 'A museum can fit a family visit, but check its conditions and hours before making it a plan with children.' }
-      ],
-      sources: [SRC_EN.sernaturPatrimonio, SRC_EN.sernaturDirectorio, SRC_EN.sernaturVida]
-    }
+  "slug": "museo-arqueologico",
+  "enSlug": "archaeological-museum",
+  "group": "E",
+  "priority": "P1",
+  "keyword": "museo arqueológico la serena",
+  "keywordEn": "la serena archaeological museum",
+  "related": [
+    "que-ver-cerca",
+    "iglesia-san-agustin",
+    "centro-historico",
+    "visita-en-dia-de-lluvia"
+  ],
+  "reviewedOn": "2026-11-30",
+  "destination": {
+    "name": "Museo Arqueológico de La Serena",
+    "address": "Cordovez esquina Cienfuegos, S/N, La Serena",
+    "mapUrl": "https://maps.app.goo.gl/fBmMfoNqhw92Y2st9"
   },
+  "es": {
+    "title": "Museo Arqueológico de La Serena: entrada y salas | La Recova",
+    "description": "Entrada por Cienfuegos, horario publicado por el museo y aviso de reparación de la sala Francisco Cornely. El Moai no está en exhibición.",
+    "h1": "Museo Arqueológico de La Serena",
+    "intro": "A un paseo del mercado, el museo permite acercarse a la arqueología regional. Su dirección es Cordovez esquina Cienfuegos; busca el acceso por Cienfuegos. Antes de ir, ten presente la reparación de la sala Francisco Cornely y consulta qué espacios están disponibles.",
+    "sections": [
+      {
+        "heading": "Antes de salir: sala Cornely y Moai",
+        "paragraphs": [
+          "El aviso vigente del museo cierra por reparaciones la sala de historia institucional Francisco Cornely hasta nuevo aviso. Sus colecciones, incluido el Moai, están resguardadas. No organices la visita para ver esa pieza.",
+          "El aviso se refiere a esa sala: no anuncia el cierre de todo el museo. Confirma con el equipo qué puedes visitar ese día."
+        ]
+      },
+      {
+        "heading": "Qué explorar",
+        "paragraphs": [
+          "Para preparar la visita, el recurso del museo «De Tequirque a la Compañía Baja» explica su vínculo con ese sector y las primeras 130 piezas de su colección. Permite conocer el contexto de El Olivar sin depender de que una pieza esté expuesta.",
+          "El museo y el mercado ofrecen experiencias distintas: patrimonio arqueológico y compras de artesanía, respectivamente."
+        ]
+      },
+      {
+        "heading": "Horario, entrada y contacto",
+        "paragraphs": [
+          "La web del museo publica martes a viernes de 09:30 a 17:30 y sábados de 10:30 a 17:30; domingos y lunes cerrado. La entrada general es gratuita. Son datos consultados el 30 de noviembre de 2026, sujetos a cambios y festivos.",
+          "La guía turística muestra otros horarios; para planificar, usa el canal del museo. Contacto: +56 512 56 2566 o mals@museoschile.gob.cl."
+        ]
+      },
+      {
+        "heading": "Llegar desde La Recova",
+        "paragraphs": [
+          "Oriéntate por Cienfuegos hacia Cordovez y comprueba los cruces antes de avanzar. El museo está en esa esquina; el mapa de abajo corresponde al museo, no al mercado.",
+          "No confundas el acceso público con cualquier puerta del edificio. Sigue la señalización y consulta al personal. No se garantiza una duración de caminata."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Se puede ver el Moai?",
+        "a": "No: el aviso del museo indica que está resguardado mientras se repara la sala Francisco Cornely."
+      },
+      {
+        "q": "¿Está cerrado todo el museo?",
+        "a": "El aviso afecta a la sala Francisco Cornely. Confirma las salas disponibles con el museo antes de ir."
+      },
+      {
+        "q": "¿Dónde está la entrada?",
+        "a": "En el sector de Cienfuegos con Cordovez. La orientación de Turismo La Serena lleva por Cienfuegos hasta el acceso; sigue la señalización local."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Museo Arqueológico de La Serena · Visítanos",
+        "url": "https://www.museoarqueologicolaserena.gob.cl/servicios/visitanos"
+      },
+      {
+        "label": "Museo Arqueológico de La Serena · Planifica tu visita",
+        "url": "https://www.museoarqueologicolaserena.gob.cl/"
+      },
+      {
+        "label": "Museo · De Tequirque a la Compañía Baja",
+        "url": "https://www.museoarqueologicolaserena.gob.cl/de-tequirque-la-compania-baja-una-historia-milenaria"
+      },
+      {
+        "label": "Turismo La Serena · Museo Arqueológico",
+        "url": "https://turismolaserena.cl/museo-arqueologico-de-la-serena"
+      }
+    ]
+  },
+  "en": {
+    "title": "La Serena Archaeological Museum: entrance and galleries | La Recova",
+    "description": "Find the Cienfuegos entrance, museum-published visiting hours and the Francisco Cornely gallery repair notice. The Moai is currently off display.",
+    "h1": "Museo Arqueológico de La Serena",
+    "intro": "Pair the market with regional archaeology at the museum on the corner of Cordovez and Cienfuegos. Approach the public entrance along Cienfuegos. Check which spaces are available before visiting: repairs affect the Francisco Cornely gallery.",
+    "sections": [
+      {
+        "heading": "Check the Cornely gallery notice first",
+        "paragraphs": [
+          "The museum says its Francisco Cornely institutional-history gallery is closed for repairs until further notice. Collections from that space, including the Moai, have been placed in storage. Do not plan around seeing it.",
+          "This notice concerns one gallery and does not announce a whole-museum closure. Ask staff which spaces are available on your visit date."
+        ]
+      },
+      {
+        "heading": "Explore the regional context",
+        "paragraphs": [
+          "The museum’s online resource “De Tequirque a la Compañía Baja” traces its connection with that district and the first 130 objects in its collection. It offers a useful introduction to El Olivar without relying on individual objects being on display.",
+          "Use the museum for archaeological context and the market for craft shopping; they serve different interests."
+        ]
+      },
+      {
+        "heading": "Published hours, admission and contact",
+        "paragraphs": [
+          "The museum website lists Tuesday–Friday 09:30–17:30 and Saturday 10:30–17:30, closed Sunday and Monday. General admission is free. Checked on 30 November 2026; holidays and operational changes can affect access.",
+          "The tourism listing has a different timetable. Use the museum’s own channel for planning: +56 512 56 2566 or mals@museoschile.gob.cl."
+        ]
+      },
+      {
+        "heading": "Walk from La Recova",
+        "paragraphs": [
+          "Follow Cienfuegos towards Cordovez, checking crossings as you go. The museum is at that corner. The map below identifies the museum rather than the market.",
+          "Follow entrance signs and ask staff if a door is closed. No fixed walking time is promised."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the Moai on display?",
+        "a": "No. The museum says it is in storage during repairs to the Francisco Cornely gallery."
+      },
+      {
+        "q": "Is the entire museum closed?",
+        "a": "The notice covers the Francisco Cornely gallery. Confirm the available galleries with the museum before setting out."
+      },
+      {
+        "q": "Where is the public entrance?",
+        "a": "At Cienfuegos and Cordovez. Turismo La Serena describes approaching the entrance along Cienfuegos; follow local signs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Museo Arqueológico de La Serena · Visítanos",
+        "url": "https://www.museoarqueologicolaserena.gob.cl/servicios/visitanos"
+      },
+      {
+        "label": "Museo Arqueológico de La Serena · Planifica tu visita",
+        "url": "https://www.museoarqueologicolaserena.gob.cl/"
+      },
+      {
+        "label": "Museo · De Tequirque a la Compañía Baja",
+        "url": "https://www.museoarqueologicolaserena.gob.cl/de-tequirque-la-compania-baja-una-historia-milenaria"
+      },
+      {
+        "label": "Turismo La Serena · Museo Arqueológico",
+        "url": "https://turismolaserena.cl/museo-arqueologico-de-la-serena"
+      }
+    ]
+  }
+},
   {
     slug: 'iglesias-historicas',
     enSlug: 'historic-churches',
@@ -414,7 +449,7 @@ export const pagesAlrededores: ContentPage[] = [
     priority: 'P1',
     keyword: 'iglesias históricas la serena centro',
     keywordEn: 'historic churches la serena centre',
-    related: ['que-ver-cerca', 'centro-historico', 'plaza-de-armas', 'museo-arqueologico'],
+    related: ['iglesia-san-agustin', 'que-ver-cerca', 'centro-historico', 'plaza-de-armas', 'museo-arqueologico'],
     es: {
       title: 'Iglesias históricas del centro de La Serena | La Recova La Serena',
       description:

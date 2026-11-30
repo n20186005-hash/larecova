@@ -4,6 +4,7 @@ import { pagesCompras } from './b-compras';
 import { pagesComidas } from './c-comidas';
 import { pagesHistoria } from './d-historia';
 import { pagesAlrededores } from './e-alrededores';
+import { pagesNearby } from './g-nearby';
 import { pagesItinerarios } from './f-itinerarios';
 
 export type { ContentPage, GroupId, PageLocale, Section, SourceRef, FaqItem } from './types';
@@ -24,7 +25,8 @@ export const ALL_PAGES: ContentPage[] = [
   ...pagesComidas,
   ...pagesHistoria,
   ...pagesAlrededores,
-  ...pagesItinerarios
+  ...pagesItinerarios,
+  ...pagesNearby
 ];
 
 export const PAGES_BY_SLUG: Record<string, ContentPage> = Object.fromEntries(

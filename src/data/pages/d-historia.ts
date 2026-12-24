@@ -181,7 +181,7 @@ export const pagesHistoria: ContentPage[] = [
         },
         {
           q: 'Is this guide official?',
-          a: 'No. It is an independent, non-official, non-profit guide that separates what public sources confirm from what is not documented.'
+          a: 'No. It is an independent, unofficial guide that separates what public sources confirm from what is not documented.'
         }
       ],
       sources: [SRC_EN.decreto, SRC_EN.turismoLaSerena, SRC_EN.sernaturVida]
